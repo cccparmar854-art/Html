@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOK TICKET FOR VACATION TRIP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            padding: 20px;
+        }
+
+        form {
+            width: 100%;
+            max-width: 450px;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        form::before {
+            content: "Vacation Trip Booking";
+            display: block;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        div {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #444;
+            text-transform: capitalize;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            outline: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #4facfe;
+            box-shadow: 0 0 8px rgba(79, 172, 254, 0.4);
+        }
+
+        textarea {
+            resize: none;
+            min-height: 100px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #4facfe, #00c6fb);
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            background: linear-gradient(135deg, #385056, #4facfe);
+        }
+
+        @media (max-width: 500px) {
+            form {
+                padding: 25px;
+            }
+
+            form::before {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <div>
+            <label for="name">name</label>
+            <input id="name" type="text" placeholder="ENTER YOUR NAME">
+        </div>
+
+        <div>
+            <label for="age">age</label>
+            <input id="age" type="text" placeholder="ENTER YOUR age">
+        </div>
+
+        <div>
+            <label for="phone">phone</label>
+            <input id="phone" type="text" placeholder="ENTER YOUR phone">
+        </div>
+
+        <div>
+            <label for="email">name</label>
+            <input id="email" type="email" placeholder="ENTER YOUR email">
+        </div>
+
+        <div>
+            <label for="address">address </label>
+            <textarea id="address" name="address" placeholder="enter your address">your address </textarea>
+        </div>
+
+        <div>
+            <button type="submit">submit</button>
+        </div>
+
+
+
+
+
+
+
+    </form>
+
+</body>
+
+</html>
